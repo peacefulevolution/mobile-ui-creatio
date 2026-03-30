@@ -1,0 +1,20 @@
+{
+  "name": "usr_qr_reader_mobile_module",
+  "version": "0.1.0",
+  "private": true,
+  "description": "Creatio Mobile remote module starter for QR scan -> UsrQRReader business process",
+  "scripts": {
+    "build": "webpack --mode production",
+    "build:dev": "webpack --mode development",
+    "clean": "rm -rf out"
+  },
+  "dependencies": {
+    "@creatio/mobile-common": "latest"
+  },
+  "devDependencies": {
+    "ts-loader": "^9.5.1",
+    "typescript": "^5.8.2",
+    "webpack": "^5.98.0",
+    "webpack-cli": "^6.0.1"
+  }
+}
